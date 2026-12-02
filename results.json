@@ -1,0 +1,42 @@
+{
+  "dataset_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_ST_Reversal_Factor_daily_CSV.zip",
+  "source_archive_sha256": "00b2781636ebcbcfc5072844d11bedf1cdaed5e0635fc3c8f36159f26e01fa41",
+  "metrics": {
+    "2010–2025": {
+      "days": 4024,
+      "gross_mean_bps_per_day": 2.2739,
+      "gross_stdev_bps_per_day": 88.1001,
+      "net_mean_bps_per_day_by_assumed_cost": {
+        "0": 2.2739,
+        "1": 1.2739,
+        "2": 0.2739,
+        "5": -2.7261,
+        "10": -7.7261
+      }
+    },
+    "2010–2017": {
+      "days": 2013,
+      "gross_mean_bps_per_day": 2.1013,
+      "gross_stdev_bps_per_day": 56.776,
+      "net_mean_bps_per_day_by_assumed_cost": {
+        "0": 2.1013,
+        "1": 1.1013,
+        "2": 0.1013,
+        "5": -2.8987,
+        "10": -7.8987
+      }
+    },
+    "2018–2025": {
+      "days": 2011,
+      "gross_mean_bps_per_day": 2.4465,
+      "gross_stdev_bps_per_day": 110.9417,
+      "net_mean_bps_per_day_by_assumed_cost": {
+        "0": 2.4465,
+        "1": 1.4465,
+        "2": 0.4465,
+        "5": -2.5535,
+        "10": -7.5535
+      }
+    }
+  }
+}
